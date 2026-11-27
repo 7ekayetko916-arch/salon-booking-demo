@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>لوحة التحكم | صالون النخبة</title>
+<meta name="theme-color" content="#15110e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">ن</div>
+    <div class="brand-txt">
+      <strong>لوحة الصالون</strong>
+      <span>صالون النخبة · إدارة الحجوزات</span>
+    </div>
+  </div>
+  <div class="top-actions">
+    <a class="top-link" href="index.html">الموقع</a>
+  </div>
+</header>
+
+<main class="admin-wrap admin">
+
+  <section class="card gate" id="gate">
+    <h2>دخول صاحب الصالون</h2>
+    <p>اكتب رمز الدخول السري</p>
+    <input class="pin-in" id="pin" type="tel" inputmode="numeric" maxlength="4" placeholder="••••" autocomplete="off" aria-label="رمز الدخول">
+    <div class="pin-err" id="pinErr"></div>
+    <button class="btn-primary btn-full" id="pinBtn" type="button">دخول</button>
+    <div class="pin-hint">رمز تجريبي للعرض: 1234</div>
+  </section>
+
+  <div id="dash" hidden>
+    <div class="stats">
+      <div class="stat">
+        <span class="k">حجوزات اليوم</span>
+        <span class="v" id="stCount">0</span>
+      </div>
+      <div class="stat gold">
+        <span class="k">إيراد متوقع</span>
+        <span class="v" id="stRevenue">0<small> ج.م</small></span>
+      </div>
+      <div class="stat">
+        <span class="k">محتاج تأكيد</span>
+        <span class="v" id="stPending">0</span>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <h2 id="listTitle">حجوزات النهاردة</h2>
+      <button class="btn-add" id="addBtn" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        حجز يدوي
+      </button>
+    </div>
+
+    <div class="add-panel" id="addPanel">
+      <div class="add-grid">
+        <div>
+          <label for="mSvc">الخدمة</label>
+          <select id="mSvc"></select>
+        </div>
+        <div>
+          <label for="mBrb">الحلاق</label>
+          <select id="mBrb"></select>
+        </div>
+        <div>
+          <label for="mTime">الساعة</label>
+          <select id="mTime"></select>
+        </div>
+        <div>
+          <label for="mName">اسم العميل</label>
+          <input id="mName" type="text" placeholder="الاسم">
+        </div>
+        <div class="full">
+          <label for="mPhone">الموبايل</label>
+          <input id="mPhone" type="tel" inputmode="numeric" maxlength="11" placeholder="01xxxxxxxxx">
+        </div>
+      </div>
+      <div class="add-actions">
+        <button class="btn-primary" id="mSave" type="button">إضافة الحجز</button>
+        <button class="btn-ghost" id="mCancel" type="button">إلغاء</button>
+      </div>
+    </div>
+
+    <div class="date-strip" id="dateStrip"></div>
+    <div class="bk-list" id="bkList"></div>
+  </div>
+
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script src="store.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

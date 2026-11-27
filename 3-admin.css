@@ -1,0 +1,103 @@
+body{padding-bottom:24px; background:#f4f1ec}
+.topbar .brand-mark{background:linear-gradient(150deg,#e3c890,#c19a54)}
+.top-link{font-size:12.5px; color:rgba(255,255,255,.7); border-bottom:1px dotted rgba(255,255,255,.3); padding-bottom:1px}
+.admin-wrap{max-width:760px; margin:0 auto; padding:16px 14px 40px}
+
+/* Gate */
+.gate{max-width:380px; margin:48px auto; padding:26px 22px; text-align:center}
+.gate h2{font-size:18px; margin-bottom:6px}
+.gate p{font-size:12.5px; color:var(--muted); margin-bottom:18px}
+.pin-in{
+  width:100%; text-align:center; letter-spacing:10px; font-size:22px; font-weight:800;
+  padding:12px; border-radius:14px; border:1.5px solid var(--line); font-family:inherit;
+}
+.pin-in:focus{outline:none; border-color:var(--gold); box-shadow:0 0 0 4px var(--gold-soft)}
+.pin-err{font-size:11.5px; color:var(--bad); margin-top:8px; min-height:16px}
+.pin-hint{margin-top:14px; font-size:11px; color:var(--muted-2); background:#f6f2ea; padding:7px 10px; border-radius:10px}
+.btn-full{width:100%; margin-top:12px}
+
+/* Stats */
+.stats{display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-bottom:16px}
+.stat{background:#fff; border:1px solid var(--line); border-radius:16px; padding:12px 10px; text-align:center}
+.stat .k{font-size:10.5px; color:var(--muted); display:block; line-height:1.4}
+.stat .v{font-size:19px; font-weight:800; display:block; line-height:1.3; margin-top:2px}
+.stat .v small{font-size:10px; font-weight:600; color:var(--muted-2)}
+.stat.gold{background:linear-gradient(160deg,#fffdf7,#fbf3e2); border-color:#eddfc0}
+
+/* Toolbar */
+.toolbar{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px}
+.toolbar h2{font-size:15px; font-weight:800}
+.btn-add{
+  display:inline-flex; align-items:center; gap:5px; font-size:12px; font-weight:700;
+  padding:8px 12px; border-radius:999px; background:var(--ink); color:#fff;
+}
+.btn-add svg{width:14px; height:14px}
+
+/* Date strip in admin */
+.admin .date-strip{padding-bottom:10px}
+.admin .day{min-width:58px}
+.admin .day.is-sel{background:var(--ink); color:#fff; border-color:var(--ink)}
+.admin .day.is-sel .day-wd{color:var(--gold-2)}
+
+/* Booking cards */
+.bk-list{display:grid; gap:10px}
+.bk{
+  background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden;
+  box-shadow:0 4px 14px rgba(21,17,14,.04);
+}
+.bk-main{display:flex; gap:12px; padding:13px 14px; align-items:flex-start}
+.bk-time{
+  flex:none; width:56px; text-align:center; border-radius:12px; padding:7px 4px;
+  background:#f7f3ec; border:1px solid var(--line);
+}
+.bk-time strong{display:block; font-size:14px; font-weight:800; line-height:1.3}
+.bk-time span{display:block; font-size:9.5px; color:var(--muted-2)}
+.bk-info{flex:1; min-width:0}
+.bk-name{display:flex; align-items:center; gap:7px; font-size:14px; font-weight:800; margin-bottom:2px}
+.bk-svc{font-size:12px; color:var(--muted); margin-bottom:5px}
+.bk-meta{display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:11px; color:var(--muted-2)}
+.pill{font-size:10px; font-weight:700; padding:2px 8px; border-radius:999px; border:1px solid transparent}
+.pill.pending{background:var(--warn-soft); color:#7a5310; border-color:#f0dfbd}
+.pill.confirmed{background:var(--ok-soft); color:var(--ok); border-color:#c8e8da}
+.pill.done{background:#eef0f4; color:#55627a; border-color:#dde1ea}
+.pill.cancelled{background:var(--bad-soft); color:var(--bad); border-color:#f3d3ce}
+.bk-price{font-size:13px; font-weight:800; white-space:nowrap}
+.bk-actions{display:grid; grid-template-columns:1fr 1fr; gap:6px; padding:0 14px 12px}
+.abtn{
+  min-width:0; display:inline-flex; align-items:center; justify-content:center; gap:4px;
+  font-size:11.5px; font-weight:700; padding:8px 6px; border-radius:10px;
+  border:1.5px solid var(--line); background:#fff; color:var(--ink-3);
+}
+.abtn svg{width:13px; height:13px}
+.abtn.ok{border-color:#c8e8da; color:var(--ok); background:#f4fbf8}
+.abtn.bad{border-color:#f3d3ce; color:var(--bad); background:#fef7f6}
+.abtn.wa{border-color:#c9e6d8; color:#1f7a4d; background:#f4fbf8}
+.abtn.neutral{color:var(--muted)}
+.abtn.wide{grid-column:1/-1}
+.bk.is-cancelled{opacity:.62}
+.empty{
+  text-align:center; padding:34px 16px; background:#fff; border:1px dashed var(--line);
+  border-radius:16px; color:var(--muted-2); font-size:12.5px;
+}
+.empty strong{display:block; color:var(--ink-3); font-size:14px; margin-bottom:4px}
+
+/* Manual add form */
+.add-panel{background:#fff; border:1px solid var(--line); border-radius:16px; padding:14px; margin-bottom:14px; display:none}
+.add-panel.is-open{display:block}
+.add-grid{display:grid; gap:9px; grid-template-columns:1fr 1fr}
+.add-grid .full{grid-column:1/-1}
+.add-panel label{display:block; font-size:11px; font-weight:700; margin-bottom:4px; color:var(--muted)}
+.add-panel select,.add-panel input{
+  width:100%; padding:10px 11px; border-radius:10px; border:1.5px solid var(--line);
+  font-family:inherit; font-size:13px; background:#fff;
+}
+.add-panel select:focus,.add-panel input:focus{outline:none; border-color:var(--gold)}
+.add-actions{display:flex; gap:8px; margin-top:11px}
+.add-actions .btn-primary{padding:10px 16px; font-size:13px; min-width:0; flex:1}
+
+@media(min-width:640px){
+  .stats{gap:12px}
+  .stat .v{font-size:22px}
+  .bk-actions{flex-wrap:nowrap}
+  .abtn{min-width:0}
+}
